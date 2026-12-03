@@ -1,0 +1,14 @@
+{
+  "name": "rayzhost-vps-manager",
+  "version": "1.0.0",
+  "description": "Telegram RichMessage bot for user-owned Railway VPS deployments",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@icanseeuanywhere/telekaf": "^4.17.1",
+    "dotenv": "^16.4.7"
+  }
+}
